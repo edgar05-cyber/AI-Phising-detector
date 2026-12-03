@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "PhishGuard",
+  "version": "1.0.0",
+  "description": "AI agent that detects phishing emails in Gmail (headers, body, links) and labels confirmed ones \"Phishing\".",
+  "permissions": ["identity", "storage", "alarms"],
+  "host_permissions": [
+    "https://gmail.googleapis.com/*",
+    "https://safebrowsing.googleapis.com/*",
+    "https://www.virustotal.com/*",
+    "https://api.anthropic.com/*"
+  ],
+  "oauth2": {
+    "client_id": "YOUR_CLIENT_ID.apps.googleusercontent.com",
+    "scopes": ["https://www.googleapis.com/auth/gmail.modify"]
+  },
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_title": "PhishGuard", "default_popup": "popup.html" },
+  "options_page": "options.html"
+}

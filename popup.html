@@ -1,0 +1,20 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  body{font:13px system-ui,sans-serif;width:360px;margin:0;padding:12px;color:#222}
+  h1{font-size:15px;margin:0 0 8px}
+  button{padding:6px 10px;margin-right:6px;cursor:pointer}
+  .item{border:1px solid #ddd;border-radius:6px;padding:8px;margin:8px 0}
+  .item.certain{border-color:#cc3a21;background:#fdf1ef}
+  .tag{font-size:11px;font-weight:600;padding:1px 6px;border-radius:8px;background:#f0c36d}
+  .certain .tag{background:#cc3a21;color:#fff}
+  .small{color:#666;font-size:12px}
+  ul{margin:4px 0 0 16px;padding:0}
+  #err{color:#b00020;margin-top:8px}
+</style>
+<h1>PhishGuard</h1>
+<button id="scan">Scan now</button><button id="opts">Settings</button>
+<div class="small" id="status"></div>
+<div id="err"></div>
+<div id="list"></div>
+<script src="popup.js"></script>
