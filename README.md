@@ -1,6 +1,6 @@
 # PhishGuard
 
-Chrome extension (Manifest V3) that watches your Gmail inbox, scores each new email for phishing, scans its links, and applies a **Phishing** label to emails it is confident are malicious.
+Chrome extension that watches your Gmail inbox, scores each new email for phishing, scans its links, and applies a **Phishing** label to emails it is confident are malicious.
 
 ## How detection works
 1. **Header checks**: SPF/DKIM/DMARC results, Reply-To and Return-Path mismatches, display-name spoofing, lookalike/homoglyph/punycode sender domains.
